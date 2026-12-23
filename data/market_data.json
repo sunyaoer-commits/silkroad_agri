@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-22T20:14:20.754610Z",
+    "generated": "2026-12-23T08:22:43.439402Z",
     "sources": [
       "UN Comtrade",
       "Grain Union KZ",
@@ -10,7 +10,7 @@
       "KTZ tariff"
     ],
     "db_records": {
-      "prices": 2190,
+      "prices": 2200,
       "trade_flows": 64,
       "news_items": 0
     }
@@ -920,6 +920,10 @@
       {
         "period": "2026-12-22",
         "value": 512.0
+      },
+      {
+        "period": "2026-12-23",
+        "value": 512.0
       }
     ],
     "barley_fca": [
@@ -1809,6 +1813,10 @@
       },
       {
         "period": "2026-12-22",
+        "value": 152.0
+      },
+      {
+        "period": "2026-12-23",
         "value": 152.0
       }
     ],
