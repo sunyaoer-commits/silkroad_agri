@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2027-01-01T21:10:00.441044Z",
+    "generated": "2027-01-02T08:49:18.692123Z",
     "sources": [
       "UN Comtrade",
       "Grain Union KZ",
@@ -10,7 +10,7 @@
       "KTZ tariff"
     ],
     "db_records": {
-      "prices": 2290,
+      "prices": 2300,
       "trade_flows": 64,
       "news_items": 0
     }
@@ -33,10 +33,6 @@
   },
   "price_history": {
     "flaxseed_fca": [
-      {
-        "period": "2025-07-01",
-        "value": 498.0
-      },
       {
         "period": "2025-08-01",
         "value": 494.5
@@ -960,13 +956,13 @@
       {
         "period": "2027-01-01",
         "value": 512.0
+      },
+      {
+        "period": "2027-01-02",
+        "value": 512.0
       }
     ],
     "barley_fca": [
-      {
-        "period": "2025-07-01",
-        "value": 152.8
-      },
       {
         "period": "2025-08-01",
         "value": 144.5
@@ -1889,6 +1885,10 @@
       },
       {
         "period": "2027-01-01",
+        "value": 152.0
+      },
+      {
+        "period": "2027-01-02",
         "value": 152.0
       }
     ],
